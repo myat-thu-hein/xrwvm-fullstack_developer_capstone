@@ -1,68 +1,70 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <!-- Link the style sheet here -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Best Cars</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .team-card { border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); padding: 20px; height: 100%; }
+    .team-card img { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; margin: 10px auto; }
+    .team-name { background-color: #5C3D7D; color: #fff; padding: 8px; border-radius: 6px; margin-top: 10px; }
+    .team-role { font-weight: 600; color: #5C3D7D; margin-top: 10px; }
+    .team-email { color: #1a73e8; }
+  </style>
 </head>
-<div>
+<body>
+  <!-- Navigation bar -->
   <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
     <div class="container-fluid">
       <h2 style="padding-right: 5%;">Dealerships</h2>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarText">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" aria-current="page" href="/">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
-          </li>
-        </ul>
+      <div class="navbar-nav">
+        <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+        <a class="nav-link active" style="font-size: larger;" href="/about">About Us</a>
+        <a class="nav-link" style="font-size: larger;" href="/contact">Contact Us</a>
       </div>
     </div>
   </nav>
-  
-    <div class="card" style="width: 80%;margin: auto; margin-top:5%;">
-      <div class="banner" name="about-header">
-      <!-- Insert header information here -->
-      </div>
-      <div style="display: flex;flex-direction: row; margin:auto">
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person1</p>
-          <p>Person1 Title</p>
-          <p class="card-text">Some text that explains the person1 in about 2 short sentences</p>
-          <p>person1@example.com</p>
-        </div>
+
+  <div class="container mt-5 mb-5">
+    <div class="card p-4">
+      <div class="about-header text-center">
+        <h1>About Us</h1>
+        Welcome to Best Cars dealership, home to the best cars in North America. We deal in selling domestic and imported cars at reasonable prices.
+        <p class="mt-2">Since 2005, we have helped over 50,000 customers find the right car, with trusted service, transparent pricing and certified pre-owned vehicles.</p>
       </div>
 
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person2</p>
-          <p>Person2 Title</p>
-          <p class="card-text">Some text that explains the person2 in about 2 short sentences</p>
-          <p>person2@example.com</p>
+      <div class="row mt-4 text-center">
+        <div class="col-md-4 mb-4">
+          <div class="team-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James Carter">
+            <div class="team-name">James Carter</div>
+            <p class="team-role">Chief Executive Officer</p>
+            <p>James has 20 years of experience in the automotive industry. He leads our national growth and customer-first strategy.</p>
+            <p class="team-email">james.carter@bestcars.com</p>
+          </div>
         </div>
-      </div>
-
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png" alt="Card image">
-        <div class="card-body">
-          <p class="title">Person3</p>
-          <p>Person3 Title</p>
-          <p class="card-text">Some text that explains the person3 in about 2 short sentences</p>
-          <p>person3@example.com</p>
+        <div class="col-md-4 mb-4">
+          <div class="team-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Emily Johnson">
+            <div class="team-name">Emily Johnson</div>
+            <p class="team-role">Head of Sales</p>
+            <p>Emily manages our sales teams across all branches. She is passionate about matching every customer with the perfect car.</p>
+            <p class="team-email">emily.johnson@bestcars.com</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="team-card">
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Michael Lee">
+            <div class="team-name">Michael Lee</div>
+            <p class="team-role">Customer Service Manager</p>
+            <p>Michael ensures every customer gets fast, friendly support. He oversees our after-sales service and warranty programs.</p>
+            <p class="team-email">michael.lee@bestcars.com</p>
+          </div>
         </div>
       </div>
     </div>
-    </div>
-    </div>
-    
-</div>
-
+  </div>
+</body>
 </html>
